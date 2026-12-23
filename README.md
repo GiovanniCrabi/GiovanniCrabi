@@ -2,7 +2,7 @@
 
 # Hey, I'm Giovanni 👋
 
-**Frontend Developer** · Based in the UK 🇬🇧 · Originally from Brazil 🇧🇷
+**Fullstack Developer** · Based in the UK 🇬🇧 · Originally from Brazil 🇧🇷
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=15&pause=1000&color=A78BFA&center=true&vCenter=true&width=380&lines=React+%26+TypeScript+Developer;Building+clean+and+thoughtful+UIs;Always+learning%2C+always+shipping" alt="Typing SVG" />
 
